@@ -1,0 +1,3 @@
+[submodule "docdb"]
+	path = docdb
+	url = https://github.com/0ank/docdb
